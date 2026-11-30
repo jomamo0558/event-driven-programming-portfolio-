@@ -1,0 +1,12 @@
+*.class
+*.log
+target/
+build/
+out/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+.env
+application-local.properties
